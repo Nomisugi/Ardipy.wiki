@@ -1,2 +1,2 @@
 Welcome to the Ardipy wiki!
-![Link Text](https://github.com/NomiSugi/Ardipy/I2CRegisterEditor/I2CRegieditor.png "Title")
+![I2CRegieditor](https://user-images.githubusercontent.com/45478283/86462148-15e71100-bd66-11ea-8f65-27ad270b4025.png)
